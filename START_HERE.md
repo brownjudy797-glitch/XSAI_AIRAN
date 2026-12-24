@@ -5,7 +5,7 @@
 | 手头的设备 | 从哪里开始 | 第一次验收看什么 |
 |---|---|---|
 | x86 Linux、ARM64 或 K3 | [OAI 从零复现](tutorials/reproduction/README.md) | gNB 监听、软件 UE 同步、两端计数增长 |
-| 只有普通电脑，想研究香山 | [XSAI-UVHS2 双核快照](https://github.com/brownjudy797-glitch/XSAI-UVHS2)（私有） | 离线脚本输出 `DUAL_RC_SNAPSHOT_PASS` |
+| 只有普通电脑，想研究香山 | [XSAI-UVHS2 双核快照](https://github.com/brownjudy797-glitch/XSAI-UVHS2) | 离线脚本输出 `DUAL_RC_SNAPSHOT_PASS` |
 | 已部署 K3 和实验核心网 | [核心网指南](tutorials/k3-cn5g/README.md) · [真实 UE 接入](tutorials/quickstart/README.md) | 分别确认注册、PDU 会话、双向 IP 收发 |
 
 ## 先跑软件仿真
@@ -25,7 +25,7 @@ git rev-parse --short=12 HEAD
 
 ## 再看香山 FPGA
 
-[私有工程首页](https://github.com/brownjudy797-glitch/XSAI-UVHS2)提供双核离线验证、RTL 阅读顺序和恢复条件。若出现 404，先确认已登录获授权的 GitHub 账号。没有访问权限仍可独立完成上面的软件仿真。
+[双核工程首页](https://github.com/brownjudy797-glitch/XSAI-UVHS2)提供双核离线验证、RTL 阅读顺序和恢复条件。[四核 F0/F3 分支](https://github.com/brownjudy797-glitch/XSAI-UVHS2/tree/codex/quad-xsai-coherent)收录了设备树、OAI 补丁和离线测试，完整位流与运行数据库未上传。
 
 ## 复现遇到问题时
 

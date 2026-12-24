@@ -2,7 +2,7 @@
 
 **新同学从这里开始 → [AIRAN 统一入口](START_HERE.md)**
 
-[软件仿真](tutorials/reproduction/README.md) · [香山 FPGA 双核工程（私有）](https://github.com/brownjudy797-glitch/XSAI-UVHS2) · [K3 测试记录](benchmarks/results/k3-20261030/README.md)
+[软件仿真](tutorials/reproduction/README.md) · [香山 FPGA 双核工程](https://github.com/brownjudy797-glitch/XSAI-UVHS2) · [K3 测试记录](benchmarks/results/k3-20261030/README.md)
 
 基于 Sionna Research Kit 与 OpenAirInterface (OAI) 的 5G NR 实验项目，重点是把真实空口 gNB、5G 核心网和 AI 物理层插件运行在进迭时空 K3 上，并研究 X100/A100 异构调度与物理层耗时。GitHub 仓库名为 `XSAI_AIRAN`；实验机上的工程路径仍是 `/home/ubuntu/sionna-rk`。
 
